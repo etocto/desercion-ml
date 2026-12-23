@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+title: "desercion-ml: code and aggregated results for a national-scale person-period early-warning model of undergraduate dropout in Peru"
+type: software
+authors:
+  - family-names: Chavez Pretel
+    given-names: Lisette Eyrit
+    affiliation: "Escuela de Posgrado, Universidad Peruana Unión"
+  - family-names: Castro Mendoza
+    given-names: Jose Luis
+    affiliation: "Escuela de Posgrado, Universidad Peruana Unión"
+  - family-names: López-Gonzales
+    given-names: Javier Linkolk
+    affiliation: "Escuela de Posgrado, Universidad Peruana Unión"
+  - family-names: Tocto-Cano
+    given-names: Esteban
+    orcid: "https://orcid.org/0000-0003-4729-4192"
+    affiliation: "Escuela de Posgrado, Universidad Peruana Unión"
+license: MIT
+repository-code: "https://github.com/etocto/desercion-ml"
+url: "https://github.com/etocto/desercion-ml"
+date-released: "2026-12-23"
+version: "1.0.0"
+keywords:
+  - university dropout
+  - early warning
+  - person-period
+  - machine learning
+  - algorithmic fairness
+  - Peru

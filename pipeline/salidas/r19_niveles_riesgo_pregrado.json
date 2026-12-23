@@ -1,0 +1,298 @@
+{
+  "umbral_t_estrella": 0.19155052317462257,
+  "n_registros": 1574154,
+  "n_estudiantes": 260806,
+  "Global": {
+    "registros": 1574154,
+    "estudiantes": 260806,
+    "tasa_base": 0.06207334225240987,
+    "niveles": [
+      {
+        "nivel": "Very high (top 5%)",
+        "registros": 78708,
+        "estudiantes": 64558,
+        "desertores": 19883,
+        "tasa_observada": 0.25261726889261577,
+        "recall_acumulado": 0.20348367156877795,
+        "pct_registros": 0.05000019057855839,
+        "alertas_por_1000_estudiantes": 301.78753556283215
+      },
+      {
+        "nivel": "High (5-10%)",
+        "registros": 78708,
+        "estudiantes": 55041,
+        "desertores": 11956,
+        "tasa_observada": 0.151903237282106,
+        "recall_acumulado": 0.3258420066930705,
+        "pct_registros": 0.05000019057855839,
+        "alertas_por_1000_estudiantes": 301.78753556283215
+      },
+      {
+        "nivel": "Moderate (10-20%)",
+        "registros": 157415,
+        "estudiantes": 92584,
+        "desertores": 16993,
+        "tasa_observada": 0.10795032239621383,
+        "recall_acumulado": 0.4997492657067125,
+        "pct_registros": 0.09999974589525548,
+        "alertas_por_1000_estudiantes": 603.5712368580478
+      },
+      {
+        "nivel": "Rest (80%)",
+        "registros": 1259323,
+        "estudiantes": 212328,
+        "desertores": 48881,
+        "tasa_observada": 0.03881529996672815,
+        "recall_acumulado": 1.0,
+        "pct_registros": 0.7999998729476278,
+        "alertas_por_1000_estudiantes": 4828.581397667232
+      }
+    ],
+    "cortes": {
+      "top 5%": {
+        "TP": 19883,
+        "FP": 58825,
+        "FN": 77830,
+        "TN": 1417616,
+        "alertas": 78708,
+        "precision": 0.25261726889261577,
+        "recall": 0.20348367156877795,
+        "especificidad": 0.9601575680978787,
+        "lift": 4.06965791958477,
+        "contactos_por_desertor": 3.958557561736156
+      },
+      "top 10%": {
+        "TP": 31839,
+        "FP": 125577,
+        "FN": 65874,
+        "TN": 1350864,
+        "alertas": 157416,
+        "precision": 0.20226025308736087,
+        "recall": 0.3258420066930705,
+        "especificidad": 0.9149461441398606,
+        "lift": 3.2584076472780636,
+        "contactos_por_desertor": 4.944125129558089
+      },
+      "top 20%": {
+        "TP": 48832,
+        "FP": 265999,
+        "FN": 48881,
+        "TN": 1210442,
+        "alertas": 314831,
+        "precision": 0.15510543752044748,
+        "recall": 0.4997492657067125,
+        "especificidad": 0.8198377043173415,
+        "lift": 2.4987447411763273,
+        "contactos_por_desertor": 6.447227228047182
+      },
+      "t*": {
+        "TP": 27782,
+        "FP": 99546,
+        "FN": 69931,
+        "TN": 1376895,
+        "alertas": 127328,
+        "precision": 0.21819238502136215,
+        "recall": 0.2843224545352205,
+        "especificidad": 0.9325770552294335,
+        "lift": 3.515073896522646,
+        "contactos_por_desertor": 4.583111367072205
+      }
+    }
+  },
+  "Public": {
+    "registros": 308736,
+    "estudiantes": 43342,
+    "tasa_base": 0.02626839759535655,
+    "niveles": [
+      {
+        "nivel": "Very high (top 5%)",
+        "registros": 55,
+        "estudiantes": 48,
+        "desertores": 15,
+        "tasa_observada": 0.2727272727272727,
+        "recall_acumulado": 0.0018495684340320592,
+        "pct_registros": 0.0001781457296849088,
+        "alertas_por_1000_estudiantes": 1.268976973836002
+      },
+      {
+        "nivel": "High (5-10%)",
+        "registros": 1061,
+        "estudiantes": 677,
+        "desertores": 216,
+        "tasa_observada": 0.20358152686145145,
+        "recall_acumulado": 0.02848335388409371,
+        "pct_registros": 0.0034365930762852407,
+        "alertas_por_1000_estudiantes": 24.47971944072724
+      },
+      {
+        "nivel": "Moderate (10-20%)",
+        "registros": 4779,
+        "estudiantes": 2478,
+        "desertores": 611,
+        "tasa_observada": 0.12785101485666459,
+        "recall_acumulado": 0.10382244143033292,
+        "pct_registros": 0.015479244402985074,
+        "alertas_por_1000_estudiantes": 110.26256287204097
+      },
+      {
+        "nivel": "Rest (80%)",
+        "registros": 302841,
+        "estudiantes": 42793,
+        "desertores": 7268,
+        "tasa_observada": 0.02399939242044505,
+        "recall_acumulado": 1.0,
+        "pct_registros": 0.9809060167910447,
+        "alertas_por_1000_estudiantes": 6987.241013335794
+      }
+    ],
+    "cortes": {
+      "top 5%": {
+        "TP": 15,
+        "FP": 40,
+        "FN": 8095,
+        "TN": 300586,
+        "alertas": 55,
+        "precision": 0.2727272727272727,
+        "recall": 0.0018495684340320592,
+        "especificidad": 0.9998669443095407,
+        "lift": 10.382333819078578,
+        "contactos_por_desertor": 3.666666666666667
+      },
+      "top 10%": {
+        "TP": 231,
+        "FP": 885,
+        "FN": 7879,
+        "TN": 299741,
+        "alertas": 1116,
+        "precision": 0.20698924731182797,
+        "recall": 0.02848335388409371,
+        "especificidad": 0.9970561428485892,
+        "lift": 7.879782029354441,
+        "contactos_por_desertor": 4.831168831168831
+      },
+      "top 20%": {
+        "TP": 842,
+        "FP": 5053,
+        "FN": 7268,
+        "TN": 295573,
+        "alertas": 5895,
+        "precision": 0.14283290924512299,
+        "recall": 0.10382244143033292,
+        "especificidad": 0.9831917399027363,
+        "lift": 5.437442795154413,
+        "contactos_por_desertor": 7.001187648456057
+      },
+      "t*": {
+        "TP": 136,
+        "FP": 506,
+        "FN": 7974,
+        "TN": 300120,
+        "alertas": 642,
+        "precision": 0.2118380062305296,
+        "recall": 0.016769420468557335,
+        "especificidad": 0.9983168455156906,
+        "lift": 8.064367286262488,
+        "contactos_por_desertor": 4.720588235294118
+      }
+    }
+  },
+  "Private": {
+    "registros": 1265418,
+    "estudiantes": 217464,
+    "tasa_base": 0.07080901330627508,
+    "niveles": [
+      {
+        "nivel": "Very high (top 5%)",
+        "registros": 78653,
+        "estudiantes": 64510,
+        "desertores": 19868,
+        "tasa_observada": 0.252603206489263,
+        "recall_acumulado": 0.22173364731091594,
+        "pct_registros": 0.06215574616450849,
+        "alertas_por_1000_estudiantes": 361.6828532538719
+      },
+      {
+        "nivel": "High (5-10%)",
+        "registros": 77647,
+        "estudiantes": 54364,
+        "desertores": 11740,
+        "tasa_observada": 0.15119708424021533,
+        "recall_acumulado": 0.35275604611452743,
+        "pct_registros": 0.06136075194125577,
+        "alertas_por_1000_estudiantes": 357.05680020601113
+      },
+      {
+        "nivel": "Moderate (10-20%)",
+        "registros": 152636,
+        "estudiantes": 90106,
+        "desertores": 16382,
+        "tasa_observada": 0.10732723603868026,
+        "recall_acumulado": 0.5355847460464493,
+        "pct_registros": 0.12062101218727725,
+        "alertas_por_1000_estudiantes": 701.8908876871574
+      },
+      {
+        "nivel": "Rest (80%)",
+        "registros": 956482,
+        "estudiantes": 169535,
+        "desertores": 41613,
+        "tasa_observada": 0.04350630748932024,
+        "recall_acumulado": 1.0,
+        "pct_registros": 0.7558624897069585,
+        "alertas_por_1000_estudiantes": 4398.346392966192
+      }
+    ],
+    "cortes": {
+      "top 5%": {
+        "TP": 19868,
+        "FP": 58785,
+        "FN": 69735,
+        "TN": 1117030,
+        "alertas": 78653,
+        "precision": 0.252603206489263,
+        "recall": 0.22173364731091594,
+        "especificidad": 0.950004890225078,
+        "lift": 3.567387747611466,
+        "contactos_por_desertor": 3.958777934366821
+      },
+      "top 10%": {
+        "TP": 31608,
+        "FP": 124692,
+        "FN": 57995,
+        "TN": 1051123,
+        "alertas": 156300,
+        "precision": 0.20222648752399233,
+        "recall": 0.35275604611452743,
+        "especificidad": 0.8939527051449421,
+        "lift": 2.8559427406407747,
+        "contactos_por_desertor": 4.944950645406226
+      },
+      "top 20%": {
+        "TP": 47990,
+        "FP": 260946,
+        "FN": 41613,
+        "TN": 914869,
+        "alertas": 308936,
+        "precision": 0.15533961726700676,
+        "recall": 0.5355847460464493,
+        "especificidad": 0.7780722307505857,
+        "lift": 2.193783107739486,
+        "contactos_por_desertor": 6.437507814127943
+      },
+      "t*": {
+        "TP": 27646,
+        "FP": 99040,
+        "FN": 61957,
+        "TN": 1076775,
+        "alertas": 126686,
+        "precision": 0.2182245867735977,
+        "recall": 0.30853877660346196,
+        "especificidad": 0.9157690623099722,
+        "lift": 3.0818758316783197,
+        "contactos_por_desertor": 4.582435071981481
+      }
+    }
+  },
+  "figura": "fig_niveles_riesgo.png",
+  "nota": "Niveles definidos por el ranking GLOBAL de registros (el mismo de la banda top 10 %); por eso el reparto por sector refleja la asignacion real que recibiria cada sector."
+}

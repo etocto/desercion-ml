@@ -1,0 +1,27 @@
+{
+  "instituciones": 174,
+  "instituciones_con_2_o_mas_semestres": 171,
+  "instituciones_que_cambian_de_estado": 0,
+  "semestres_cubiertos": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "instituciones_por_estado": {
+    "LICENCIADA": 101,
+    "DENEGADA": 37,
+    "LEY_CREACION": 36
+  },
+  "holdout_estudiantes": 260806,
+  "holdout_estudiantes_no_licenciada": 3338,
+  "nota": "Si ninguna institucion cambia de estado entre los 12 archivos, el campo de licencia es el estado final del licenciamiento y no el vigente en cada semestre."
+}

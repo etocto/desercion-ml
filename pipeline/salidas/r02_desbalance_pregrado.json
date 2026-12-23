@@ -1,0 +1,24 @@
+{
+  "nivel": "pregrado",
+  "n_dev": 3845596,
+  "prevalencia_dev": 0.10611697120550365,
+  "metricas": {
+    "balanced": {
+      "AUC_oof": 0.7845407295358684,
+      "PR_AUC_oof": 0.33019645596872693,
+      "ECE_cruda": 0.3057529674015275,
+      "ECE_cruda_q": 0.30575296740152746,
+      "Brier_crudo": 0.186523134672175
+    },
+    "none": {
+      "AUC_oof": 0.7840462422194383,
+      "PR_AUC_oof": 0.33447952963345445,
+      "ECE_cruda": 0.008023814078642184,
+      "ECE_cruda_q": 0.009514191195754643,
+      "Brier_crudo": 0.08226391314668245
+    }
+  },
+  "regla": "max AUC OOF; |dAUC|<0.002 -> menor ECE cruda (cuantiles); empate -> mas simple",
+  "elegido": "none",
+  "class_weight": null
+}

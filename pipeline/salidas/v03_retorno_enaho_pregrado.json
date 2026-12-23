@@ -1,0 +1,192 @@
+{
+  "anio_enaho": "2025",
+  "archivos": [
+    "enaho01a-2025-300.dta",
+    "enaho01a-2025-500.dta"
+  ],
+  "codigos_p301a": {
+    "secundaria_completa": 6,
+    "univ_incompleta": 9,
+    "univ_completa": 10
+  },
+  "componentes_ingreso": [
+    "i524a1",
+    "d529t",
+    "i530a",
+    "d536",
+    "i538a1",
+    "d540t",
+    "i541a",
+    "d543",
+    "d544t"
+  ],
+  "edad": [
+    25,
+    64
+  ],
+  "excluye_matriculados": true,
+  "niveles": {
+    "secundaria_completa": {
+      "n": 11953,
+      "n_con_ingreso": 11287,
+      "poblacion": 4755328.313905716,
+      "media_anual": 19212.397657340272,
+      "mediana_anual": 16549.0
+    },
+    "univ_completa": {
+      "n": 4559,
+      "n_con_ingreso": 4480,
+      "poblacion": 1797301.3008693457,
+      "media_anual": 38022.50014466687,
+      "mediana_anual": 31994.0
+    },
+    "univ_incompleta": {
+      "n": 1220,
+      "n_con_ingreso": 1166,
+      "poblacion": 463774.0044398308,
+      "media_anual": 23562.191404457033,
+      "mediana_anual": 18919.0
+    }
+  },
+  "prima_completar": {
+    "beta": 0.5102707431505283,
+    "se": 0.03344237809551621,
+    "prima": 0.6657421221705273,
+    "ic": [
+      0.5600590640002174,
+      0.778584466192227
+    ],
+    "beta_secundaria": -0.23132039135090585,
+    "n": 16933
+  },
+  "perfil_edad": [
+    {
+      "edad": "25-29",
+      "n_univ_incompleta": 200,
+      "media_univ_incompleta": 20278.111412135975,
+      "n_univ_completa": 908,
+      "media_univ_completa": 28987.24356833633,
+      "brecha_cruda": 8709.132156200354,
+      "brecha_ajustada": 13499.992925125793
+    },
+    {
+      "edad": "30-34",
+      "n_univ_incompleta": 238,
+      "media_univ_incompleta": 22268.267263700574,
+      "n_univ_completa": 811,
+      "media_univ_completa": 37902.78675574834,
+      "brecha_cruda": 15634.519492047766,
+      "brecha_ajustada": 14824.923505196502
+    },
+    {
+      "edad": "35-39",
+      "n_univ_incompleta": 138,
+      "media_univ_incompleta": 24128.042225719575,
+      "n_univ_completa": 664,
+      "media_univ_completa": 41312.32887561497,
+      "brecha_cruda": 17184.286649895395,
+      "brecha_ajustada": 16063.054035170642
+    },
+    {
+      "edad": "40-44",
+      "n_univ_incompleta": 134,
+      "media_univ_incompleta": 25388.15747901988,
+      "n_univ_completa": 569,
+      "media_univ_completa": 42242.89643928265,
+      "brecha_cruda": 16854.738960262774,
+      "brecha_ajustada": 16901.96583808224
+    },
+    {
+      "edad": "45-49",
+      "n_univ_incompleta": 123,
+      "media_univ_incompleta": 26856.734163410638,
+      "n_univ_completa": 429,
+      "media_univ_completa": 40520.61494743858,
+      "brecha_cruda": 13663.880784027944,
+      "brecha_ajustada": 17879.6591965187
+    },
+    {
+      "edad": "50-54",
+      "n_univ_incompleta": 114,
+      "media_univ_incompleta": 27886.083199542285,
+      "n_univ_completa": 438,
+      "media_univ_completa": 47630.28949569979,
+      "brecha_cruda": 19744.206296157507,
+      "brecha_ajustada": 18564.940208287167
+    },
+    {
+      "edad": "55-59",
+      "n_univ_incompleta": 114,
+      "media_univ_incompleta": 26337.012455153777,
+      "n_univ_completa": 364,
+      "media_univ_completa": 39642.49533439739,
+      "brecha_cruda": 13305.482879243613,
+      "brecha_ajustada": 17533.658563525685
+    },
+    {
+      "edad": "60-64",
+      "n_univ_incompleta": 105,
+      "media_univ_incompleta": 22537.91359364444,
+      "n_univ_completa": 297,
+      "media_univ_completa": 44167.93080036637,
+      "brecha_cruda": 21630.01720672193,
+      "brecha_ajustada": 15004.438425128825
+    }
+  ],
+  "valor_presente": {
+    "brecha_cruda_0": 633631.3221227863,
+    "brecha_cruda_3": 358332.86541621573,
+    "brecha_cruda_5": 261830.65050806056,
+    "brecha_ajustada_0": 651363.1634851777,
+    "brecha_ajustada_3": 379308.8060860333,
+    "brecha_ajustada_5": 282326.9408968562
+  },
+  "brecha_anual_media": {
+    "cruda": 15840.78305306966,
+    "ajustada": 16284.079087129443
+  },
+  "comparacion_v_estrella": [
+    {
+      "escenario": "Text-message nudges",
+      "clave": "Nudge",
+      "valor_minimo_V": 309.8298732162861,
+      "anios_brecha_ajustada": 0.01902655173550271,
+      "anios_brecha_cruda": 0.01955899984099881,
+      "cubre_vp_ajustado_3": true
+    },
+    {
+      "escenario": "One-to-one student coaching",
+      "clave": "Coach",
+      "valor_minimo_V": 98881.8744307296,
+      "anios_brecha_ajustada": 6.072303745373205,
+      "anios_brecha_cruda": 6.24223399180813,
+      "cubre_vp_ajustado_3": true
+    },
+    {
+      "escenario": "One-to-one coaching, equal-allocation lotteries",
+      "clave": "CoachSens",
+      "valor_minimo_V": 71499.20151145064,
+      "anios_brecha_ajustada": 4.390742708192933,
+      "anios_brecha_cruda": 4.513615347922802,
+      "cubre_vp_ajustado_3": true
+    },
+    {
+      "escenario": "Comprehensive support programme (ASAP Ohio)",
+      "clave": "Asap",
+      "valor_minimo_V": 68962.13307072174,
+      "anios_brecha_ajustada": 4.234942160482861,
+      "anios_brecha_cruda": 4.35345480331909,
+      "cubre_vp_ajustado_3": true
+    },
+    {
+      "escenario": "ASAP Ohio, total incremental cost",
+      "clave": "AsapSens",
+      "valor_minimo_V": 100294.92831372359,
+      "anios_brecha_ajustada": 6.159078924702249,
+      "anios_brecha_cruda": 6.331437529174938,
+      "cubre_vp_ajustado_3": true
+    }
+  ],
+  "min_celda": 30,
+  "nota": "Ingreso laboral anual (suma de componentes del modulo 500), ocupados de 25 a 64 anios, ponderado con fac500a. Asociacion, no efecto causal."
+}

@@ -1,0 +1,72 @@
+{
+  "flujo_pregrado": {
+    "r00_todos_niveles": 1895305,
+    "r00_pregrado": 1583435,
+    "r01_poblacion": 1582200,
+    "solo_r00": 8953,
+    "solo_r01": 7718,
+    "motivos_solo_r00": {
+      "first undergraduate enrolment in 2025": 8953
+    },
+    "motivos_solo_r01": {
+      "first enrolment at another level": 7718
+    },
+    "solo_r01_nivel_primera_matricula": {
+      "MAESTRIA": 6349,
+      "SEGUNDA_ESPECIALIDAD": 738,
+      "DOCTORADO": 631
+    },
+    "solo_r01_semestre_primera_matricula": {
+      "1": 3101,
+      "2": 1413,
+      "3": 1348,
+      "4": 578,
+      "5": 672,
+      "6": 240,
+      "7": 201,
+      "8": 98,
+      "9": 59,
+      "10": 8
+    }
+  },
+  "flujo_todos": {
+    "r00_todos": 1895305,
+    "r01_todos": 1883215,
+    "solo_r00": 12090,
+    "solo_r00_primera_matricula_2025": 12090,
+    "solo_r01": 0
+  },
+  "desertores_holdout": {
+    "trayectorias_dropout": 81355,
+    "estudiantes_con_registro_positivo": 68440,
+    "sin_registro_positivo": 12915,
+    "sin_registro_positivo_por_semestre_ultima": {
+      "9": 2186,
+      "10": 10729
+    },
+    "registros_positivos": 97713,
+    "registros_hold": 1574154,
+    "registros_por_estudiante_positivo": {
+      "1": 39167,
+      "2": 29273
+    }
+  },
+  "licencias": {
+    "estado": {
+      "LICENCIADA": 1570410,
+      "LEY_CREACION": 11259,
+      "DENEGADA": 531
+    },
+    "estudiantes_que_cambian": 531
+  },
+  "edad_faltante_holdout": {
+    "registros_hold": 1574154,
+    "sin_grupo_edad": 50,
+    "valores": {
+      "<=20": 1088447,
+      "21-25": 255276,
+      "26+": 230381,
+      "SIN_DATO": 50
+    }
+  }
+}

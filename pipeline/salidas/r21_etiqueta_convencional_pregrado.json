@@ -1,0 +1,137 @@
+{
+  "class_weight": null,
+  "n_dev": 3845596,
+  "n_hold": 1574154,
+  "n_boot": 1000,
+  "definiciones": {
+    "conv_ausencia": "Absence at a semester cut-off",
+    "conv_sin_egresados": "Absence at a semester cut-off, completions removed"
+  },
+  "contaminacion": {
+    "conv_ausencia": {
+      "desarrollo": {
+        "positivos_convencionales": 557268,
+        "positivos_validos": 408083,
+        "tasa_convencional": 0.14491069784761582,
+        "tasa_valida": 0.10611697120550365,
+        "pct_falsos_positivos": 0.2677078174235736,
+        "pct_validos_perdidos": 0.0
+      },
+      "holdout": {
+        "positivos_convencionales": 199501,
+        "positivos_validos": 97713,
+        "tasa_convencional": 0.126735376589584,
+        "tasa_valida": 0.06207334225240987,
+        "pct_falsos_positivos": 0.5102129813885645,
+        "pct_validos_perdidos": 0.0
+      }
+    },
+    "conv_sin_egresados": {
+      "desarrollo": {
+        "positivos_convencionales": 549131,
+        "positivos_validos": 408083,
+        "tasa_convencional": 0.14279477095357912,
+        "tasa_valida": 0.10611697120550365,
+        "pct_falsos_positivos": 0.2568567427444453,
+        "pct_validos_perdidos": 0.0
+      },
+      "holdout": {
+        "positivos_convencionales": 169429,
+        "positivos_validos": 97713,
+        "tasa_convencional": 0.10763178189681569,
+        "tasa_valida": 0.06207334225240987,
+        "pct_falsos_positivos": 0.42328054819422883,
+        "pct_validos_perdidos": 0.0
+      }
+    }
+  },
+  "variantes": {
+    "conv_ausencia": {
+      "etiqueta": "Absence at a semester cut-off",
+      "spw": 5.90080176862838,
+      "AUC_valida": 0.7435582543869037,
+      "AUC_referencia": 0.7439299054839541,
+      "dif_AUC": -0.0003716510970503961,
+      "dif_AUC_ic95": [
+        -0.0008822047112274966,
+        0.00013144027958427994
+      ],
+      "p_boot": 0.164,
+      "PR_AUC_valida": 0.1656371562491033,
+      "top10_valida": {
+        "k": 0.1,
+        "marcados": 157415,
+        "TP": 31740,
+        "FP": 125675,
+        "FN": 65973,
+        "precision": 0.20163262713210303,
+        "recall": 0.3248288354671333,
+        "p_media_banda": 0.35624340890756756,
+        "y_obs_banda": 0.20163262713210303
+      },
+      "AUC_aparente": 0.7229757393401702,
+      "AUC_aparente_ic95": [
+        0.7215326716847191,
+        0.7245293951325258
+      ],
+      "p_media": 0.12737041654420825,
+      "tasa_valida": 0.06207334225240987,
+      "tasa_convencional_holdout": 0.126735376589584
+    },
+    "conv_sin_egresados": {
+      "etiqueta": "Absence at a semester cut-off, completions removed",
+      "spw": 6.0030575582147065,
+      "AUC_valida": 0.7428056631970754,
+      "AUC_referencia": 0.7439299054839541,
+      "dif_AUC": -0.001124242286878685,
+      "dif_AUC_ic95": [
+        -0.0016300928271852256,
+        -0.0006795894786180174
+      ],
+      "p_boot": 0.0,
+      "PR_AUC_valida": 0.16530830403141578,
+      "top10_valida": {
+        "k": 0.1,
+        "marcados": 157415,
+        "TP": 31648,
+        "FP": 125767,
+        "FN": 66065,
+        "precision": 0.2010481847346187,
+        "recall": 0.32388730261070686,
+        "p_media_banda": 0.3531145668053853,
+        "y_obs_banda": 0.2010481847346187
+      },
+      "AUC_aparente": 0.7339531652630453,
+      "AUC_aparente_ic95": [
+        0.7323976551069138,
+        0.7356140778180807
+      ],
+      "p_media": 0.12194053938523423,
+      "tasa_valida": 0.06207334225240987,
+      "tasa_convencional_holdout": 0.10763178189681569
+    }
+  },
+  "referencia": {
+    "AUC_valida": 0.7439299054839541,
+    "PR_AUC_valida": 0.17414772693742148,
+    "top10_valida": {
+      "k": 0.1,
+      "marcados": 157415,
+      "TP": 31839,
+      "FP": 125576,
+      "FN": 65874,
+      "precision": 0.20226153797287424,
+      "recall": 0.3258420066930705,
+      "p_media_banda": 0.2526529001645374,
+      "y_obs_banda": 0.20226153797287424
+    },
+    "p_media": 0.08099966691003091,
+    "tasa_valida": 0.06207334225240987,
+    "AUC_aparente": {
+      "conv_ausencia": 0.710476287146348,
+      "conv_sin_egresados": 0.7220954319097062
+    }
+  },
+  "spw_referencia": 8.423563343731544,
+  "nota": "Mismas filas, predictores e hiperparametros que el modelo principal; solo cambia la etiqueta de entrenamiento. Probabilidades sin calibrar (el AUC no depende de Platt)."
+}

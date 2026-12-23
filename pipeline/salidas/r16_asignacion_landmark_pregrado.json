@@ -1,0 +1,272 @@
+{
+  "k": 0.1,
+  "umbral_t_estrella": 0.19155052317462257,
+  "n_registros": 1574154,
+  "n_estudiantes": 260806,
+  "n_boot": 1000,
+  "por_landmark": [
+    {
+      "landmark_t": 1,
+      "registros": 260806,
+      "eventos": 32725,
+      "tasa": 0.1254764077513554,
+      "banda_global": {
+        "alertas": 87912,
+        "TP": 19901,
+        "precision": 0.22637410137410138,
+        "recall": 0.6081283422459893,
+        "pct_de_todas_las_alertas": 0.5584728266048343
+      },
+      "umbral_t_estrella": {
+        "alertas": 77870,
+        "TP": 18471,
+        "precision": 0.23720303069217927,
+        "recall": 0.5644308632543926,
+        "pct_de_todas_las_alertas": 0.6115701181201307
+      },
+      "banda_por_landmark": {
+        "alertas": 26081,
+        "TP": 7727,
+        "precision": 0.29626931482688545,
+        "recall": 0.23611917494270435,
+        "pct_de_todas_las_alertas": 0.16568096203078447
+      }
+    },
+    {
+      "landmark_t": 2,
+      "registros": 198259,
+      "eventos": 10841,
+      "tasa": 0.05468099808835917,
+      "banda_global": {
+        "alertas": 13015,
+        "TP": 1811,
+        "precision": 0.13914713791778716,
+        "recall": 0.16705101005442302,
+        "pct_de_todas_las_alertas": 0.08267954133977067
+      },
+      "umbral_t_estrella": {
+        "alertas": 3689,
+        "TP": 515,
+        "precision": 0.1396042287882895,
+        "recall": 0.04750484272668573,
+        "pct_de_todas_las_alertas": 0.02897241769288766
+      },
+      "banda_por_landmark": {
+        "alertas": 19826,
+        "TP": 2648,
+        "precision": 0.13356198930697064,
+        "recall": 0.24425790978692002,
+        "pct_de_todas_las_alertas": 0.12594573648335314
+      }
+    },
+    {
+      "landmark_t": 3,
+      "registros": 198459,
+      "eventos": 10166,
+      "tasa": 0.05122468620722668,
+      "banda_global": {
+        "alertas": 9188,
+        "TP": 1440,
+        "precision": 0.1567261645624728,
+        "recall": 0.14164863269722605,
+        "pct_de_todas_las_alertas": 0.05836800813137249
+      },
+      "umbral_t_estrella": {
+        "alertas": 8120,
+        "TP": 1326,
+        "precision": 0.16330049261083743,
+        "recall": 0.13043478260869565,
+        "pct_de_todas_las_alertas": 0.06377230459914551
+      },
+      "banda_por_landmark": {
+        "alertas": 19846,
+        "TP": 2617,
+        "precision": 0.1318653632973899,
+        "recall": 0.2574267165060004,
+        "pct_de_todas_las_alertas": 0.1260727875642402
+      }
+    },
+    {
+      "landmark_t": 4,
+      "registros": 193277,
+      "eventos": 8943,
+      "tasa": 0.04627037878278326,
+      "banda_global": {
+        "alertas": 8513,
+        "TP": 1501,
+        "precision": 0.176318571596382,
+        "recall": 0.16784076931678407,
+        "pct_de_todas_las_alertas": 0.05407997967156878
+      },
+      "umbral_t_estrella": {
+        "alertas": 7322,
+        "TP": 1374,
+        "precision": 0.18765364654465994,
+        "recall": 0.15363971821536399,
+        "pct_de_todas_las_alertas": 0.05750502638853983
+      },
+      "banda_por_landmark": {
+        "alertas": 19328,
+        "TP": 2615,
+        "precision": 0.13529594370860928,
+        "recall": 0.29240746952924074,
+        "pct_de_todas_las_alertas": 0.12278216456926508
+      }
+    },
+    {
+      "landmark_t": 5,
+      "registros": 191747,
+      "eventos": 8709,
+      "tasa": 0.04541922429034092,
+      "banda_global": {
+        "alertas": 9716,
+        "TP": 1731,
+        "precision": 0.17815973651708522,
+        "recall": 0.19875990354805373,
+        "pct_de_todas_las_alertas": 0.06172219928215227
+      },
+      "umbral_t_estrella": {
+        "alertas": 8258,
+        "TP": 1566,
+        "precision": 0.189634294017922,
+        "recall": 0.17981398553220806,
+        "pct_de_todas_las_alertas": 0.06485611962804724
+      },
+      "banda_por_landmark": {
+        "alertas": 19175,
+        "TP": 2630,
+        "precision": 0.13715775749674056,
+        "recall": 0.30198645079802505,
+        "pct_de_todas_las_alertas": 0.12181022380047898
+      }
+    },
+    {
+      "landmark_t": 6,
+      "registros": 184029,
+      "eventos": 8822,
+      "tasa": 0.047938096713018054,
+      "banda_global": {
+        "alertas": 9144,
+        "TP": 1669,
+        "precision": 0.18252405949256342,
+        "recall": 0.18918612559510314,
+        "pct_de_todas_las_alertas": 0.05808849220214084
+      },
+      "umbral_t_estrella": {
+        "alertas": 7330,
+        "TP": 1441,
+        "precision": 0.1965893587994543,
+        "recall": 0.1633416458852868,
+        "pct_de_todas_las_alertas": 0.05756785624528776
+      },
+      "banda_por_landmark": {
+        "alertas": 18403,
+        "TP": 2675,
+        "precision": 0.14535673531489432,
+        "recall": 0.3032192246656087,
+        "pct_de_todas_las_alertas": 0.11690605207823805
+      }
+    },
+    {
+      "landmark_t": 7,
+      "registros": 177781,
+      "eventos": 8398,
+      "tasa": 0.047237893813174635,
+      "banda_global": {
+        "alertas": 9916,
+        "TP": 1800,
+        "precision": 0.18152480839048002,
+        "recall": 0.21433674684448678,
+        "pct_de_todas_las_alertas": 0.06299272623320522
+      },
+      "umbral_t_estrella": {
+        "alertas": 7430,
+        "TP": 1492,
+        "precision": 0.20080753701211307,
+        "recall": 0.1776613479399857,
+        "pct_de_todas_las_alertas": 0.05835322945463684
+      },
+      "banda_por_landmark": {
+        "alertas": 17778,
+        "TP": 2734,
+        "precision": 0.153785577680279,
+        "recall": 0.32555370326268157,
+        "pct_de_todas_las_alertas": 0.1129357058005171
+      }
+    },
+    {
+      "landmark_t": 8,
+      "registros": 169796,
+      "eventos": 9109,
+      "tasa": 0.05364672901599567,
+      "banda_global": {
+        "alertas": 10011,
+        "TP": 1986,
+        "precision": 0.19838178004195386,
+        "recall": 0.21802612800526952,
+        "pct_de_todas_las_alertas": 0.06359622653495538
+      },
+      "umbral_t_estrella": {
+        "alertas": 7309,
+        "TP": 1597,
+        "precision": 0.21849774250923518,
+        "recall": 0.17532111098913164,
+        "pct_de_todas_las_alertas": 0.057402927871324456
+      },
+      "banda_por_landmark": {
+        "alertas": 16980,
+        "TP": 2943,
+        "precision": 0.17332155477031802,
+        "recall": 0.32308705675705346,
+        "pct_de_todas_las_alertas": 0.10786636767312298
+      }
+    }
+  ],
+  "totales": {
+    "banda_global": {
+      "alertas": 157415,
+      "TP": 31839,
+      "precision": 0.20226153797287424,
+      "recall": 0.3258420066930705
+    },
+    "banda_por_landmark": {
+      "alertas": 157417,
+      "TP": 26589,
+      "precision": 0.16890805948531606,
+      "recall": 0.2721132295600381
+    },
+    "umbral_t_estrella": {
+      "alertas": 127328,
+      "TP": 27782,
+      "precision": 0.21819238502136215,
+      "recall": 0.2843224545352205
+    }
+  },
+  "ic95": {
+    "prec_global": [
+      0.20000037427215855,
+      0.2045514821342774
+    ],
+    "rec_global": [
+      0.32237745606697993,
+      0.3290459754805176
+    ],
+    "prec_lm": [
+      0.16662845333913814,
+      0.1712353951941977
+    ],
+    "rec_lm": [
+      0.26866816137315574,
+      0.27535907044227986
+    ],
+    "dif_prec": [
+      -0.03513736558643941,
+      -0.03164857931558269
+    ],
+    "dif_rec": [
+      -0.056753240831677626,
+      -0.050498096353260045
+    ]
+  },
+  "nota": "Banda global = 10 % de todos los registros del hold-out ordenados por riesgo calibrado. Banda por landmark = 10 % de los registros de cada landmark. El umbral t* reproduce la sensibilidad por landmark de la Tabla 7. IC por bootstrap de estudiantes con marcas fijas."
+}

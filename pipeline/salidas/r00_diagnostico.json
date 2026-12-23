@@ -1,0 +1,134 @@
+{
+  "n_ingresantes_2020_2024_todos_niveles": 1895305,
+  "nivel_ingresantes": {
+    "PREGRADO": 1583435,
+    "MAESTRIA": 238958,
+    "SEGUNDA_ESPECIALIDAD": 54727,
+    "DOCTORADO": 18185
+  },
+  "nivel_crudo_ingresantes": {
+    "Carrera Profesional": 1583435,
+    "Maestría": 238958,
+    "Segunda Especialidad": 54727,
+    "Doctorado": 18185
+  },
+  "pct_pregrado": 0.8354512862045951,
+  "edad_por_nivel": {
+    "DOCTORADO": {
+      "count": 18070.0,
+      "mean": 44.18,
+      "50%": 44.0
+    },
+    "MAESTRIA": {
+      "count": 238638.0,
+      "mean": 36.87,
+      "50%": 35.0
+    },
+    "PREGRADO": {
+      "count": 1583229.0,
+      "mean": 21.49,
+      "50%": 19.0
+    },
+    "SEGUNDA_ESPECIALIDAD": {
+      "count": 54671.0,
+      "mean": 38.88,
+      "50%": 37.0
+    }
+  },
+  "egresos_mismo_nivel": 182819,
+  "egresos_antes_del_ingreso_mismo_nivel": 9,
+  "semestres_hasta_egreso_por_nivel": {
+    "DOCTORADO": {
+      "count": 4587.0,
+      "min": 1.0,
+      "25%": 6.0,
+      "50%": 6.0,
+      "75%": 6.0
+    },
+    "MAESTRIA": {
+      "count": 73140.0,
+      "min": 1.0,
+      "25%": 3.0,
+      "50%": 3.0,
+      "75%": 4.0
+    },
+    "PREGRADO": {
+      "count": 85088.0,
+      "min": 1.0,
+      "25%": 9.0,
+      "50%": 10.0,
+      "75%": 10.0
+    },
+    "SEGUNDA_ESPECIALIDAD": {
+      "count": 19995.0,
+      "min": 1.0,
+      "25%": 2.0,
+      "50%": 2.0,
+      "75%": 3.0
+    }
+  },
+  "ingresantes_con_egreso_de_otro_nivel": 6589,
+  "pregrado_egreso_en_8_semestres_o_menos": 20546,
+  "licencia_valores_crudos": {
+    "Licenciada": 3547804,
+    "Licencia Denegada": 110597,
+    "Ley de Creación": 25511
+  },
+  "licencia_estado_nuevo": {
+    "LICENCIADA": 3547804,
+    "DENEGADA": 110597,
+    "LEY_CREACION": 25511
+  },
+  "licencia_discrepancias_viejo_vs_nuevo": 110597,
+  "valores_gestion": {
+    "Privado": 2797646,
+    "Público": 886266
+  },
+  "valores_tipo_entidad": {
+    "Universidad": 3647596,
+    "Escuela Superior": 23781,
+    "Escuela de Posgrado": 10805,
+    "Instituto": 1730
+  },
+  "valores_area": {
+    "Ciencias Administrativas y Derecho": 1153920,
+    "Ingeniería, Industria y Construcción": 721120,
+    "Salud y bienestar": 453853,
+    "Ciencias Sociales, Periodismo e Información": 423767,
+    "Educación": 246018,
+    "Tecnología de la Información y la Comunicación": 192251,
+    "Ciencias Naturales, Matemáticas y Estadística": 132103,
+    "Sin información": 124888,
+    "Agricultura, Silvicultura, Pesca y Veterinaria": 93800,
+    "Arte y Humanidades": 72230,
+    "Servicios": 69962
+  },
+  "valores_departamento": {
+    "Lima": 1731569,
+    "La Libertad": 288771,
+    "Arequipa": 232492,
+    "Junín": 172505,
+    "Lambayeque": 167178,
+    "Piura": 156490,
+    "Cusco": 133550,
+    "Áncash": 96487,
+    "Puno": 95457,
+    "Ica": 92919,
+    "Huánuco": 82545,
+    "Cajamarca": 69277,
+    "Tacna": 57417,
+    "Callao": 50753,
+    "San Martín": 49573,
+    "Ayacucho": 30654,
+    "Huancavelica": 30091,
+    "Loreto": 30023,
+    "Apurímac": 29768,
+    "Ucayali": 25728,
+    "Pasco": 13940,
+    "Amazonas": 12300,
+    "Tumbes": 12099,
+    "Madre de Dios": 11815,
+    "Moquegua": 10511
+  },
+  "estudiantes_con_mas_de_un_nivel": 124117
+}

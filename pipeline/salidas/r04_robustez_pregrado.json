@@ -1,0 +1,382 @@
+{
+  "class_weight": null,
+  "rolling_origin": [
+    {
+      "modelo": "RandomForest",
+      "train": "2020",
+      "test": 2021,
+      "n_test": 1624857,
+      "AUC": 0.7627019999959639,
+      "AUC_landmarks_comunes": 0.7496671114794872,
+      "prevalencia": 0.07542079087575092
+    },
+    {
+      "modelo": "XGBoost",
+      "train": "2020",
+      "test": 2021,
+      "n_test": 1624857,
+      "AUC": 0.7623083435339744,
+      "AUC_landmarks_comunes": 0.7497658950287307,
+      "prevalencia": 0.07542079087575092
+    },
+    {
+      "modelo": "RandomForest",
+      "train": "2020--2021",
+      "test": 2022,
+      "n_test": 1187452,
+      "AUC": 0.7617901357745827,
+      "AUC_landmarks_comunes": 0.7693127887874266,
+      "prevalencia": 0.09880146734352209
+    },
+    {
+      "modelo": "XGBoost",
+      "train": "2020--2021",
+      "test": 2022,
+      "n_test": 1187452,
+      "AUC": 0.7629817532578425,
+      "AUC_landmarks_comunes": 0.7717016989359844,
+      "prevalencia": 0.09880146734352209
+    },
+    {
+      "modelo": "RandomForest",
+      "train": "2020--2022",
+      "test": 2023,
+      "n_test": 780082,
+      "AUC": 0.7624141615856663,
+      "AUC_landmarks_comunes": 0.7626675389818164,
+      "prevalencia": 0.1487587202371033
+    },
+    {
+      "modelo": "XGBoost",
+      "train": "2020--2022",
+      "test": 2023,
+      "n_test": 780082,
+      "AUC": 0.7574916082602551,
+      "AUC_landmarks_comunes": 0.7606385125515621,
+      "prevalencia": 0.1487587202371033
+    },
+    {
+      "modelo": "RandomForest",
+      "train": "2020--2023",
+      "test": 2024,
+      "n_test": 253205,
+      "AUC": 0.7482444160510225,
+      "AUC_landmarks_comunes": 0.7482444160510225,
+      "prevalencia": 0.2060346359669043
+    },
+    {
+      "modelo": "XGBoost",
+      "train": "2020--2023",
+      "test": 2024,
+      "n_test": 253205,
+      "AUC": 0.7493182707620796,
+      "AUC_landmarks_comunes": 0.7493182707620796,
+      "prevalencia": 0.2060346359669043
+    }
+  ],
+  "rolling_origin_por_landmark": [
+    {
+      "modelo": "RandomForest",
+      "test": 2021,
+      "landmark_t": 1,
+      "n": 316593,
+      "AUC": 0.7441944831915461
+    },
+    {
+      "modelo": "RandomForest",
+      "test": 2021,
+      "landmark_t": 2,
+      "n": 252111,
+      "AUC": 0.7035344868229462
+    },
+    {
+      "modelo": "RandomForest",
+      "test": 2021,
+      "landmark_t": 3,
+      "n": 239354,
+      "AUC": 0.7174055710025771
+    },
+    {
+      "modelo": "RandomForest",
+      "test": 2021,
+      "landmark_t": 4,
+      "n": 229640,
+      "AUC": 0.7306440546979023
+    },
+    {
+      "modelo": "RandomForest",
+      "test": 2021,
+      "landmark_t": 5,
+      "n": 221470,
+      "AUC": 0.7436001926303578
+    },
+    {
+      "modelo": "RandomForest",
+      "test": 2021,
+      "landmark_t": 6,
+      "n": 214755,
+      "AUC": 0.7482504272156847
+    },
+    {
+      "modelo": "RandomForest",
+      "test": 2021,
+      "landmark_t": 7,
+      "n": 150934,
+      "AUC": 0.7306722225845604
+    },
+    {
+      "modelo": "XGBoost",
+      "test": 2021,
+      "landmark_t": 1,
+      "n": 316593,
+      "AUC": 0.74270181413268
+    },
+    {
+      "modelo": "XGBoost",
+      "test": 2021,
+      "landmark_t": 2,
+      "n": 252111,
+      "AUC": 0.7023858538482777
+    },
+    {
+      "modelo": "XGBoost",
+      "test": 2021,
+      "landmark_t": 3,
+      "n": 239354,
+      "AUC": 0.717919893121817
+    },
+    {
+      "modelo": "XGBoost",
+      "test": 2021,
+      "landmark_t": 4,
+      "n": 229640,
+      "AUC": 0.7297621053881747
+    },
+    {
+      "modelo": "XGBoost",
+      "test": 2021,
+      "landmark_t": 5,
+      "n": 221470,
+      "AUC": 0.7433451242204681
+    },
+    {
+      "modelo": "XGBoost",
+      "test": 2021,
+      "landmark_t": 6,
+      "n": 214755,
+      "AUC": 0.74621574927439
+    },
+    {
+      "modelo": "XGBoost",
+      "test": 2021,
+      "landmark_t": 7,
+      "n": 150934,
+      "AUC": 0.7285945346674879
+    },
+    {
+      "modelo": "RandomForest",
+      "test": 2022,
+      "landmark_t": 1,
+      "n": 318942,
+      "AUC": 0.7676296536718715
+    },
+    {
+      "modelo": "RandomForest",
+      "test": 2022,
+      "landmark_t": 2,
+      "n": 247576,
+      "AUC": 0.7104585127472098
+    },
+    {
+      "modelo": "RandomForest",
+      "test": 2022,
+      "landmark_t": 3,
+      "n": 232177,
+      "AUC": 0.7057477724693885
+    },
+    {
+      "modelo": "RandomForest",
+      "test": 2022,
+      "landmark_t": 4,
+      "n": 221915,
+      "AUC": 0.7156777629596499
+    },
+    {
+      "modelo": "RandomForest",
+      "test": 2022,
+      "landmark_t": 5,
+      "n": 166842,
+      "AUC": 0.6810242566102626
+    },
+    {
+      "modelo": "XGBoost",
+      "test": 2022,
+      "landmark_t": 1,
+      "n": 318942,
+      "AUC": 0.7682166868770737
+    },
+    {
+      "modelo": "XGBoost",
+      "test": 2022,
+      "landmark_t": 2,
+      "n": 247576,
+      "AUC": 0.7116137901613724
+    },
+    {
+      "modelo": "XGBoost",
+      "test": 2022,
+      "landmark_t": 3,
+      "n": 232177,
+      "AUC": 0.7060369540268844
+    },
+    {
+      "modelo": "XGBoost",
+      "test": 2022,
+      "landmark_t": 4,
+      "n": 221915,
+      "AUC": 0.716520221367597
+    },
+    {
+      "modelo": "XGBoost",
+      "test": 2022,
+      "landmark_t": 5,
+      "n": 166842,
+      "AUC": 0.6700222139330194
+    },
+    {
+      "modelo": "RandomForest",
+      "test": 2023,
+      "landmark_t": 1,
+      "n": 338392,
+      "AUC": 0.7667715863454376
+    },
+    {
+      "modelo": "RandomForest",
+      "test": 2023,
+      "landmark_t": 2,
+      "n": 256362,
+      "AUC": 0.7049463746545472
+    },
+    {
+      "modelo": "RandomForest",
+      "test": 2023,
+      "landmark_t": 3,
+      "n": 185328,
+      "AUC": 0.7198307738908528
+    },
+    {
+      "modelo": "XGBoost",
+      "test": 2023,
+      "landmark_t": 1,
+      "n": 338392,
+      "AUC": 0.7676912084715459
+    },
+    {
+      "modelo": "XGBoost",
+      "test": 2023,
+      "landmark_t": 2,
+      "n": 256362,
+      "AUC": 0.6805265056299614
+    },
+    {
+      "modelo": "XGBoost",
+      "test": 2023,
+      "landmark_t": 3,
+      "n": 185328,
+      "AUC": 0.7000497452350414
+    },
+    {
+      "modelo": "RandomForest",
+      "test": 2024,
+      "landmark_t": 1,
+      "n": 253205,
+      "AUC": 0.7482444160510225
+    },
+    {
+      "modelo": "XGBoost",
+      "test": 2024,
+      "landmark_t": 1,
+      "n": 253205,
+      "AUC": 0.7493182707620796
+    }
+  ],
+  "composicion_landmarks_test": [
+    {
+      "test": 2021,
+      "t1": 316593,
+      "t2": 252111,
+      "t3": 239354,
+      "t4": 229640,
+      "t5": 221470,
+      "t6": 214755,
+      "t7": 150934
+    },
+    {
+      "test": 2022,
+      "t1": 318942,
+      "t2": 247576,
+      "t3": 232177,
+      "t4": 221915,
+      "t5": 166842
+    },
+    {
+      "test": 2023,
+      "t1": 338392,
+      "t2": 256362,
+      "t3": 185328
+    },
+    {
+      "test": 2024,
+      "t1": 253205
+    }
+  ],
+  "institucional": {
+    "particiones": [
+      {
+        "particion": 1,
+        "instituciones_fuera": 26,
+        "n_test": 1837647,
+        "AUC": 0.7696932046213928
+      },
+      {
+        "particion": 2,
+        "instituciones_fuera": 26,
+        "n_test": 1061941,
+        "AUC": 0.7753070500828289
+      },
+      {
+        "particion": 3,
+        "instituciones_fuera": 26,
+        "n_test": 598394,
+        "AUC": 0.7008286344059096
+      },
+      {
+        "particion": 4,
+        "instituciones_fuera": 26,
+        "n_test": 1245672,
+        "AUC": 0.7440745277419075
+      },
+      {
+        "particion": 5,
+        "instituciones_fuera": 26,
+        "n_test": 1835981,
+        "AUC": 0.7517263031827479
+      }
+    ],
+    "n_instituciones": 131,
+    "instituciones_fuera": 26,
+    "AUC_media": 0.7483259440069573,
+    "AUC_min": 0.7008286344059096,
+    "AUC_max": 0.7753070500828289
+  },
+  "ablacion_covid": {
+    "AUC_con": 0.7840462422194383,
+    "AUC_sin": 0.7813582830495177,
+    "delta": 0.002687959169920595
+  },
+  "sensibilidad_tmax": {
+    "AUC_tmax6": 0.7836359482648542,
+    "AUC_tmax8_en_t_le_6": 0.7836242716315706,
+    "AUC_tmax8": 0.7840462422194383
+  }
+}

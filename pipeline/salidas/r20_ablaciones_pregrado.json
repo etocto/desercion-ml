@@ -1,0 +1,106 @@
+{
+  "class_weight": null,
+  "n_dev": 3845596,
+  "n_hold": 1574154,
+  "n_boot": 1000,
+  "referencia": {
+    "AUC": 0.7439299054839541,
+    "PR_AUC": 0.17414772693742148,
+    "top10": {
+      "k": 0.1,
+      "marcados": 157415,
+      "TP": 31839,
+      "FP": 125576,
+      "FN": 65874,
+      "precision": 0.20226153797287424,
+      "recall": 0.3258420066930705,
+      "p_media_banda": 0.2526529001645374,
+      "y_obs_banda": 0.20226153797287424
+    }
+  },
+  "variantes": {
+    "sin_LICENSED": {
+      "predictores": [
+        "ENTRY_AGE",
+        "n_semesters_t",
+        "FIELD_OF_STUDY",
+        "DEPARTMENT",
+        "COVID_COHORT",
+        "IS_PRIVATE",
+        "gap_t"
+      ],
+      "AUC": 0.7428065987336254,
+      "AUC_referencia": 0.7439299054839541,
+      "dif_AUC": -0.0011233067503286787,
+      "dif_AUC_ic95": [
+        -0.0013306829808150179,
+        -0.0009361236305871657
+      ],
+      "p_boot": 0.0,
+      "PR_AUC": 0.17426854614606715,
+      "top10": {
+        "k": 0.1,
+        "marcados": 157415,
+        "TP": 31955,
+        "FP": 125460,
+        "FN": 65758,
+        "precision": 0.20299844360448496,
+        "recall": 0.32702915681639083,
+        "p_media_banda": 0.25454699409502346,
+        "y_obs_banda": 0.20299844360448496
+      },
+      "por_sector": {
+        "Public": {
+          "AUC_variante": 0.6872023800759095,
+          "AUC_referencia": 0.6924823819951271
+        },
+        "Private": {
+          "AUC_variante": 0.7305274258495355,
+          "AUC_referencia": 0.7308019240046416
+        }
+      }
+    },
+    "edad_indicador": {
+      "predictores": [
+        "ENTRY_AGE",
+        "n_semesters_t",
+        "FIELD_OF_STUDY",
+        "DEPARTMENT",
+        "COVID_COHORT",
+        "IS_PRIVATE",
+        "LICENSED",
+        "gap_t"
+      ],
+      "AUC": 0.7437733117104386,
+      "AUC_referencia": 0.7439299054839541,
+      "dif_AUC": -0.00015659377351551207,
+      "dif_AUC_ic95": [
+        -0.0003106711877638085,
+        -1.0301317808328331e-05
+      ],
+      "p_boot": 0.036,
+      "PR_AUC": 0.17463544720199922,
+      "top10": {
+        "k": 0.1,
+        "marcados": 157415,
+        "TP": 31863,
+        "FP": 125552,
+        "FN": 65850,
+        "precision": 0.2024140012070006,
+        "recall": 0.3260876239599644,
+        "p_media_banda": 0.24829516319505607,
+        "y_obs_banda": 0.2024140012070006
+      },
+      "por_sector": {
+        "Public": {
+          "AUC_variante": 0.689304701411259,
+          "AUC_referencia": 0.6924823819951271
+        },
+        "Private": {
+          "AUC_variante": 0.7309352584608982,
+          "AUC_referencia": 0.7308019240046416
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "n_muestra": 29998,
+  "conjunto": "hold-out 2020 (estratificado por landmark)",
+  "escala": "probabilidad cruda del RF",
+  "tabla": [
+    {
+      "variable": "ENTRY_AGE",
+      "descripcion": "Entry age",
+      "shap": 0.037469332372700434,
+      "pct": 26.641575187093306
+    },
+    {
+      "variable": "n_semesters_t",
+      "descripcion": "Current enrolment count $n_i^{(t)}$",
+      "shap": 0.036023986729233654,
+      "pct": 25.613900494394134
+    },
+    {
+      "variable": "COVID_COHORT",
+      "descripcion": "COVID-19 cohort",
+      "shap": 0.017974013643152983,
+      "pct": 12.779945773381005
+    },
+    {
+      "variable": "IS_PRIVATE",
+      "descripcion": "Private university",
+      "shap": 0.015339956020173528,
+      "pct": 10.907068949430117
+    },
+    {
+      "variable": "gap_t",
+      "descripcion": "Stop-out with return",
+      "shap": 0.012902515167413205,
+      "pct": 9.173991266140002
+    },
+    {
+      "variable": "FIELD_OF_STUDY",
+      "descripcion": "Field of study",
+      "shap": 0.011062941574993358,
+      "pct": 7.866011244314155
+    },
+    {
+      "variable": "DEPARTMENT",
+      "descripcion": "Department",
+      "shap": 0.009457167847552812,
+      "pct": 6.724268416672116
+    },
+    {
+      "variable": "LICENSED",
+      "descripcion": "SUNEDU-licensed (control)",
+      "shap": 0.0004124176990365588,
+      "pct": 0.2932386685751515
+    }
+  ],
+  "permutacion": [
+    {
+      "variable": "ENTRY_AGE",
+      "delta_auc": 0.08862595161037545,
+      "sd": 0.003929457494392767
+    },
+    {
+      "variable": "n_semesters_t",
+      "delta_auc": 0.0667795171238496,
+      "sd": 0.0016522741846426567
+    },
+    {
+      "variable": "IS_PRIVATE",
+      "delta_auc": 0.03521862613728029,
+      "sd": 0.0019241779189792323
+    },
+    {
+      "variable": "gap_t",
+      "delta_auc": 0.03050684064869851,
+      "sd": 0.001566965236424871
+    },
+    {
+      "variable": "FIELD_OF_STUDY",
+      "delta_auc": 0.008955839310190773,
+      "sd": 0.00048286112760924995
+    },
+    {
+      "variable": "DEPARTMENT",
+      "delta_auc": 0.007156331163095597,
+      "sd": 0.0008908692325283089
+    },
+    {
+      "variable": "LICENSED",
+      "delta_auc": 0.000812887498035475,
+      "sd": 0.0003473846489601147
+    },
+    {
+      "variable": "COVID_COHORT",
+      "delta_auc": 0.0,
+      "sd": 0.0
+    }
+  ],
+  "auc_muestra": 0.7515507946643021
+}

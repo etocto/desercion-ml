@@ -1,0 +1,328 @@
+{
+  "min_eventos": 20,
+  "todos_los_landmarks": {
+    "registros": 1574154,
+    "eventos": 97713,
+    "AUC_conjunto": 0.7439299054839541,
+    "min_eventos": 20,
+    "k": 113,
+    "AUC_conjunto_incluidas": 0.7437973301300699,
+    "registros_incluidos": 1571070,
+    "eventos_incluidos": 97601,
+    "AUC_combinado": 0.6624745567291109,
+    "AUC_ic95": [
+      0.6507413689788561,
+      0.6740110333875977
+    ],
+    "AUC_intervalo_prediccion95": [
+      0.5425630082207199,
+      0.7645911476896924
+    ],
+    "I2": 0.9605301115598741,
+    "tau2": 0.06390284133868887,
+    "AUC_institucional_cuartiles": [
+      0.6045306206282735,
+      0.6783494814529011,
+      0.7115214407573212
+    ]
+  },
+  "por_landmark": [
+    {
+      "registros": 260806,
+      "eventos": 32725,
+      "AUC_conjunto": 0.7138406919882232,
+      "min_eventos": 20,
+      "k": 71,
+      "AUC_conjunto_incluidas": 0.7016956389690107,
+      "registros_incluidos": 245655,
+      "eventos_incluidos": 32286,
+      "AUC_combinado": 0.6347097232026601,
+      "AUC_ic95": [
+        0.6209454966462262,
+        0.6482572651855832
+      ],
+      "AUC_intervalo_prediccion95": [
+        0.5357847481103757,
+        0.723435386257866
+      ],
+      "I2": 0.8953354273796597,
+      "tau2": 0.041147737955082746,
+      "AUC_institucional_cuartiles": [
+        0.590683997250206,
+        0.6330036797804093,
+        0.6729144854843396
+      ],
+      "landmark_t": 1
+    },
+    {
+      "registros": 198259,
+      "eventos": 10841,
+      "AUC_conjunto": 0.6935075078294992,
+      "min_eventos": 20,
+      "k": 58,
+      "AUC_conjunto_incluidas": 0.6839365381074377,
+      "registros_incluidos": 180393,
+      "eventos_incluidos": 10388,
+      "AUC_combinado": 0.6218931696469208,
+      "AUC_ic95": [
+        0.6056421686250986,
+        0.6378749037048531
+      ],
+      "AUC_intervalo_prediccion95": [
+        0.517226127947903,
+        0.7163141380961533
+      ],
+      "I2": 0.8039516287593794,
+      "tau2": 0.044565138235784445,
+      "AUC_institucional_cuartiles": [
+        0.5823588490729866,
+        0.6217621370068195,
+        0.6659994551409907
+      ],
+      "landmark_t": 2
+    },
+    {
+      "registros": 198459,
+      "eventos": 10166,
+      "AUC_conjunto": 0.7081944153660945,
+      "min_eventos": 20,
+      "k": 50,
+      "AUC_conjunto_incluidas": 0.6980527903994131,
+      "registros_incluidos": 176412,
+      "eventos_incluidos": 9613,
+      "AUC_combinado": 0.6535509082369136,
+      "AUC_ic95": [
+        0.6391329947964912,
+        0.667692281938362
+      ],
+      "AUC_intervalo_prediccion95": [
+        0.5707044162480621,
+        0.7280285884495216
+      ],
+      "I2": 0.7347974212917079,
+      "tau2": 0.02925888431843537,
+      "AUC_institucional_cuartiles": [
+        0.6258463775687914,
+        0.6589185056516906,
+        0.685115737602168
+      ],
+      "landmark_t": 3
+    },
+    {
+      "registros": 193277,
+      "eventos": 8943,
+      "AUC_conjunto": 0.7217990253123374,
+      "min_eventos": 20,
+      "k": 53,
+      "AUC_conjunto_incluidas": 0.7145894034082194,
+      "registros_incluidos": 174681,
+      "eventos_incluidos": 8505,
+      "AUC_combinado": 0.6738407358698301,
+      "AUC_ic95": [
+        0.6598482656934012,
+        0.6875301835421801
+      ],
+      "AUC_intervalo_prediccion95": [
+        0.5959082111568608,
+        0.743219801900154
+      ],
+      "I2": 0.6743179328703608,
+      "tau2": 0.027172609269734513,
+      "AUC_institucional_cuartiles": [
+        0.6355235886300828,
+        0.6843805355840367,
+        0.7088416988416988
+      ],
+      "landmark_t": 4
+    },
+    {
+      "registros": 191747,
+      "eventos": 8709,
+      "AUC_conjunto": 0.7247981510555273,
+      "min_eventos": 20,
+      "k": 48,
+      "AUC_conjunto_incluidas": 0.7187183250733175,
+      "registros_incluidos": 170047,
+      "eventos_incluidos": 8190,
+      "AUC_combinado": 0.6874887237654407,
+      "AUC_ic95": [
+        0.6705263076540231,
+        0.7039634106743431
+      ],
+      "AUC_intervalo_prediccion95": [
+        0.5867057405744109,
+        0.7731959677422965
+      ],
+      "I2": 0.7797369332637156,
+      "tau2": 0.045780156502768704,
+      "AUC_institucional_cuartiles": [
+        0.6687648405743918,
+        0.7050591300880982,
+        0.7287466377209662
+      ],
+      "landmark_t": 5
+    },
+    {
+      "registros": 184029,
+      "eventos": 8822,
+      "AUC_conjunto": 0.7173967736581903,
+      "min_eventos": 20,
+      "k": 46,
+      "AUC_conjunto_incluidas": 0.7089762044219701,
+      "registros_incluidos": 161639,
+      "eventos_incluidos": 8307,
+      "AUC_combinado": 0.6972846683321249,
+      "AUC_ic95": [
+        0.6749926364982696,
+        0.7186849406496363
+      ],
+      "AUC_intervalo_prediccion95": [
+        0.5525885276553063,
+        0.811175559135923
+      ],
+      "I2": 0.8772841324959834,
+      "tau2": 0.09284858643004136,
+      "AUC_institucional_cuartiles": [
+        0.6823715384594548,
+        0.7144078374699911,
+        0.7376388833551614
+      ],
+      "landmark_t": 6
+    },
+    {
+      "registros": 177781,
+      "eventos": 8398,
+      "AUC_conjunto": 0.7358232736483089,
+      "min_eventos": 20,
+      "k": 45,
+      "AUC_conjunto_incluidas": 0.7284894543006619,
+      "registros_incluidos": 156043,
+      "eventos_incluidos": 7894,
+      "AUC_combinado": 0.7053435525169723,
+      "AUC_ic95": [
+        0.6838737189284421,
+        0.7259395964376743
+      ],
+      "AUC_intervalo_prediccion95": [
+        0.5696052934288646,
+        0.8123737943246885
+      ],
+      "I2": 0.8620737815201879,
+      "tau2": 0.08368794551109576,
+      "AUC_institucional_cuartiles": [
+        0.694483952539501,
+        0.7183664785451941,
+        0.7434438494251062
+      ],
+      "landmark_t": 7
+    },
+    {
+      "registros": 169796,
+      "eventos": 9109,
+      "AUC_conjunto": 0.7320333099094877,
+      "min_eventos": 20,
+      "k": 48,
+      "AUC_conjunto_incluidas": 0.7287513172134091,
+      "registros_incluidos": 152464,
+      "eventos_incluidos": 8615,
+      "AUC_combinado": 0.6894707770681284,
+      "AUC_ic95": [
+        0.6709416474727657,
+        0.7074115376908574
+      ],
+      "AUC_intervalo_prediccion95": [
+        0.5761034776003616,
+        0.7838922896926056
+      ],
+      "I2": 0.8202247861859049,
+      "tau2": 0.05757411796234816,
+      "AUC_institucional_cuartiles": [
+        0.664482095086122,
+        0.7007133038879798,
+        0.7293903137727189
+      ],
+      "landmark_t": 8
+    }
+  ],
+  "landmark1_por_sector": {
+    "Public": {
+      "registros": 43342,
+      "eventos": 1402,
+      "AUC_conjunto": 0.7158938674704778,
+      "min_eventos": 20,
+      "k": 25,
+      "AUC_conjunto_incluidas": 0.7281007292468795,
+      "registros_incluidos": 28315,
+      "eventos_incluidos": 1017,
+      "AUC_combinado": 0.6262731975134256,
+      "AUC_ic95": [
+        0.5972335857372676,
+        0.6544305313137521
+      ],
+      "AUC_intervalo_prediccion95": [
+        0.5106993662417479,
+        0.7290324706224425
+      ],
+      "I2": 0.5227020824470879,
+      "tau2": 0.04848806343805531,
+      "AUC_institucional_cuartiles": [
+        0.5897089397089397,
+        0.6171507064364207,
+        0.6692546583850931
+      ]
+    },
+    "Private": {
+      "registros": 217464,
+      "eventos": 31323,
+      "AUC_conjunto": 0.6782895351043637,
+      "min_eventos": 20,
+      "k": 46,
+      "AUC_conjunto_incluidas": 0.6781849689545504,
+      "registros_incluidos": 217340,
+      "eventos_incluidos": 31269,
+      "AUC_combinado": 0.637633252933425,
+      "AUC_ic95": [
+        0.6218110728460888,
+        0.6531627101372249
+      ],
+      "AUC_intervalo_prediccion95": [
+        0.5379883397695513,
+        0.7267044749922992
+      ],
+      "I2": 0.9265061691526774,
+      "tau2": 0.04076699255230306,
+      "AUC_institucional_cuartiles": [
+        0.5919100067324524,
+        0.6338081878554278,
+        0.676448814474589
+      ]
+    }
+  },
+  "landmark1_sensibilidad": {
+    "registros": 260806,
+    "eventos": 32725,
+    "AUC_conjunto": 0.7138406919882232,
+    "min_eventos": 10,
+    "k": 92,
+    "AUC_conjunto_incluidas": 0.7082392038845626,
+    "registros_incluidos": 254412,
+    "eventos_incluidos": 32580,
+    "AUC_combinado": 0.6287754954124118,
+    "AUC_ic95": [
+      0.6154448810855978,
+      0.6419128729445621
+    ],
+    "AUC_intervalo_prediccion95": [
+      0.5276305863337333,
+      0.7197656503417447
+    ],
+    "I2": 0.8746537701315463,
+    "tau2": 0.043079223105181454,
+    "AUC_institucional_cuartiles": [
+      0.5771455640630944,
+      0.6306331658743557,
+      0.6745046596579803
+    ]
+  },
+  "nota": "AUC intrainstitucional: metaanalisis DerSimonian-Laird de logit(AUC) por institucion con error estandar de Hanley-McNeil; solo instituciones con al menos min_eventos eventos y no eventos en el landmark. Comparable con modelos de una sola universidad."
+}

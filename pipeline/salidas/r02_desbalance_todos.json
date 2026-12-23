@@ -1,0 +1,24 @@
+{
+  "nivel": "todos",
+  "n_dev": 4321671,
+  "prevalencia_dev": 0.12877287512168326,
+  "metricas": {
+    "balanced": {
+      "AUC_oof": 0.798060249690215,
+      "PR_AUC_oof": 0.4227260800601605,
+      "ECE_cruda": 0.28182131996994836,
+      "ECE_cruda_q": 0.28182131996994847,
+      "Brier_crudo": 0.1821053840753342
+    },
+    "none": {
+      "AUC_oof": 0.7970637732711737,
+      "PR_AUC_oof": 0.4240484761760002,
+      "ECE_cruda": 0.011496857023878232,
+      "ECE_cruda_q": 0.012280395410324906,
+      "Brier_crudo": 0.09300820739184776
+    }
+  },
+  "regla": "max AUC OOF; |dAUC|<0.002 -> menor ECE cruda (cuantiles); empate -> mas simple",
+  "elegido": "none",
+  "class_weight": null
+}

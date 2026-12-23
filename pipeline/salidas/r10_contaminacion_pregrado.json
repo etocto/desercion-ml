@@ -1,0 +1,83 @@
+{
+  "figura_poblacion": {
+    "por_cohorte": {
+      "2020": 260806,
+      "2021": 316593,
+      "2022": 318942,
+      "2023": 338392,
+      "2024": 347467
+    },
+    "desenlace_pct": {
+      "dropout": 0.2752787258248009,
+      "completion": 0.05337315130830489,
+      "censored": 0.6713481228668942
+    }
+  },
+  "contaminacion": [
+    {
+      "corte": "2022-I",
+      "k": 5,
+      "etiquetados": 30540,
+      "tasa_stopout": 0.3103143418467583,
+      "tasa_espuria_verificada": 0.20887360838244926,
+      "de_ellos_egresados": 45
+    },
+    {
+      "corte": "2022-II",
+      "k": 6,
+      "etiquetados": 61972,
+      "tasa_stopout": 0.28879171238623896,
+      "tasa_espuria_verificada": 0.20378558058478022,
+      "de_ellos_egresados": 97
+    },
+    {
+      "corte": "2023-I",
+      "k": 7,
+      "etiquetados": 103535,
+      "tasa_stopout": 0.24412034577679045,
+      "tasa_espuria_verificada": 0.18269184333800165,
+      "de_ellos_egresados": 234
+    },
+    {
+      "corte": "2023-II",
+      "k": 8,
+      "etiquetados": 151957,
+      "tasa_stopout": 0.2445297024816231,
+      "tasa_espuria_verificada": 0.2010437163144837,
+      "de_ellos_egresados": 551
+    },
+    {
+      "corte": "2024-I",
+      "k": 9,
+      "etiquetados": 201053,
+      "tasa_stopout": 0.1721337159853372,
+      "tasa_espuria_verificada": 0.15525756889974285,
+      "de_ellos_egresados": 979
+    },
+    {
+      "corte": "2024-II",
+      "k": 10,
+      "etiquetados": 248610,
+      "tasa_stopout": 0.1406942600860786,
+      "tasa_espuria_verificada": 0.1484373114516713,
+      "de_ellos_egresados": 1966
+    }
+  ],
+  "contaminacion_resumen": {
+    "stopout_min": 0.1406942600860786,
+    "stopout_max": 0.3103143418467583,
+    "stopout_mediana": 0.24432502412920676,
+    "verif_min": 0.1484373114516713,
+    "verif_max": 0.20887360838244926,
+    "verif_mediana": 0.19186777982624267,
+    "n_cortes": 6,
+    "primer_corte": "2022-I",
+    "ultimo_corte": "2024-II"
+  },
+  "ventanas_no_retorno": {
+    "w1": 0.8614957676392103,
+    "w2": 0.8375997369195355,
+    "w3": 0.8030197710329642
+  },
+  "avisos_consistencia": []
+}
